@@ -1,0 +1,9 @@
+//File made to create conflict
+#include <stdio.h>
+
+int main() {
+	printf("Hello world!\n");
+	for (int i = 10; i < 6; --i) {
+		printf("i = %d\n", i);
+	}
+}
